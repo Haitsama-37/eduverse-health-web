@@ -1,0 +1,27 @@
+# Dependencies & Build Outputs
+node_modules/
+.nuxt/
+.output/
+.nitro/
+.cache/
+dist/
+
+# Environment Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime CMS Storage, Uploads & Private Payment Proofs
+server/data/store.json
+server/data/store.json.*.tmp
+server/data/uploads/
+server/data/private-proofs/
+
+# Local Audit / Temporary / OS Files
+_audit/
+_drive_meta/
+_drive_assets/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
